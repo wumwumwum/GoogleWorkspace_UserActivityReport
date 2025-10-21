@@ -1,7 +1,7 @@
 # GoogleWorkspace_UserActivityReport
 Google Workspace_Using the Apps Script function, I've created a script to run a report of the 100 most recent reported user events (pwd change, blocked address, etc.)
 
-Simple Project #4
+Sample Project #4
 
 I wrote this script to bypass the need to access the Google Workspace admin dashboard. The dashboard is too big and does not lend itself to actual admin needs. This script lets me review the most recent user events to allow for quicker review and response.
 
